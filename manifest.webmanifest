@@ -1,0 +1,12 @@
+{
+  "name": "Империя скуфа. Кликай на пиво - Copy",
+  "short_name": "Империя скуфа. Кликай на пиво - Copy",
+  "id": "com.example.gamename",
+  "description": "",
+  "orientation": "any",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
